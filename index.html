@@ -3,27 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Juan David Salazar: diseño gráfico y multimedial, y desarrollo front-end en formación. Proyectos, trayectoria y contacto.">
   <title>Juan David Salazar | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-  <header>
-    <a href="#inicio">Logo</a>
-    <nav>
-      <ul>
-        <li><a href="#proyectos">Proyectos</a></li>
-        <li><a href="#sobre-mi">Sobre mí</a></li>
-        <li><a href="#contacto">Contacto</a></li>
-      </ul>
-    </nav>
+  <header class="header">
+    <div class="container">
+      <a class="logo" href="#inicio">Logo</a>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section id="inicio">
-      <h1>Juan David Salazar</h1>
-      <p>Título</p>
-      <p>Descripción</p>
-      <a href="#proyectos">Ver proyectos</a>
-      <a href="cv.pdf">Descargar CV</a>
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-texto">
+          <h1>Juan David Salazar</h1>
+          <p class="hero-titulo">Diseñador Gráfico y Multimedial</p>
+          <p>Diseño visual, video y producción de impresión. Me formo en desarrollo front-end para llevar el diseño de la idea al código.</p>
+          <div class="hero-botones">
+            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn btn-secondary" href="cv.pdf">Descargar CV</a>
+          </div>
+        </div>
+        <img src="img/hero.png" alt="Foto de perfil">
+      </div>
     </section>
   </main>
 </body>
