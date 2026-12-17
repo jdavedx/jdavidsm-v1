@@ -13,32 +13,126 @@
 <body>
   <header class="header">
     <div class="container">
-      <a class="logo" href="#inicio">Logo</a>
+      <a class="logo" href="#start-hero"><img src="img/icons/logo.svg" alt="Logo de Juan David Salazar"></a>
       <nav>
         <ul class="nav-list">
-          <li><a href="#proyectos">Proyectos</a></li>
-          <li><a href="#sobre-mi">Sobre mí</a></li>
-          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#projects">Proyectos</a></li>
+          <li><a href="#about">Sobre mí</a></li>
+          <li><a href="#contact">Contacto</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <section id="inicio" class="hero">
+    <section id="start-hero" class="hero">
       <div class="container hero-grid">
-        <div class="hero-texto">
+        <div class="hero-title">
           <h1>Juan David Salazar</h1>
-          <p class="hero-titulo">Diseñador Gráfico y Multimedial</p>
-          <p>Diseño visual, video y producción de impresión. Me formo en desarrollo front-end para llevar el diseño de la idea al código.</p>
-          <div class="hero-botones">
-            <a class="btn btn-primary" href="#proyectos">Ver proyectos</a>
+          <p class="hero-subtitle">Diseñador Gráfico y Multimedial</p>
+          <p class="hero-description">Diseño visual, video y producción de impresión. Me formo en desarrollo front-end para llevar el diseño de la idea al código.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#projects">Ver proyectos</a>
             <a class="btn btn-secondary" href="cv.pdf">Descargar CV</a>
           </div>
         </div>
-        <img src="img/hero.png" alt="Foto de perfil">
+        <div class="hero-visual">
+          <div class="hero-box">
+            <img class="hero-img" src="img/hero.webp" alt="Foto de perfil de Juan David Salazar, diseñador gráfico y multimedial">
+          </div>
+          <ul class="social-links">
+            <li><a href="https://github.com/jdavedx" target="_blank" rel="noopener noreferrer"><img src="img/icons/github.svg" alt="GitHub"></a></li>
+            <li><a href="https://www.linkedin.com/in/jdavidsalazm" target="_blank" rel="noopener noreferrer"><img src="img/icons/linkedin.svg" alt="LinkedIn"></a></li>
+            <li><a href="https://www.behance.net/jdavidsalazm" target="_blank" rel="noopener noreferrer"><img src="img/icons/behance.svg" alt="Behance"></a></li>
+            <li><a href="https://www.instagram.com/jdavedxsm" target="_blank" rel="noopener noreferrer"><img src="img/icons/instagram.svg" alt="Instagram"></a></li>
+          </ul>
+        </div>
       </div>
     </section>
+
+    <section id="design-projects" class="group">
+      <div class="container">
+        <h2>Diseño</h2>
+        <ul class="project-list">
+          <li class="project">
+            <div class="project-img" aria-hidden="true"></div>
+            <div>
+              <h3 class="project-title"><a href="#">Caciques Cannabicos <span aria-hidden="true">↗</span></a></h3>
+              <p>Material gráfico y sitio web para una marca local del sector del cannabis. Proyecto en curso, con varias piezas que se irán sumando.</p>
+            </div>
+          </li>
+          <li class="project">
+            <div class="project-img" aria-hidden="true"></div>
+            <div>
+              <h3 class="project-title"><a href="#">La Maranita (en proceso) <span aria-hidden="true">↗</span></a></h3>
+              <p>Identidad gráfica para un emprendimiento, desde el nombre: definición del naming, logotipo y manual de identidad básico.</p>
+            </div>
+          </li>
+          <li class="project">
+            <div class="project-img" aria-hidden="true"></div>
+            <div>
+              <h3 class="project-title"><a href="#">José María Corella <span class="project-sub">• Estética Dental &amp; Ortodoncia</span> <span aria-hidden="true">↗</span></a></h3>
+              <p>Dos años como diseñador del consultorio: identidad visual, un video promocional con animación gráfica por categoría de servicio y papelería (tarjetas, tríptico y hoja membrete).</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="dev-projects" class="group">
+      <div class="container">
+        <h2>Desarrollo</h2>
+        <ul class="project-list">
+          <li class="project">
+            <div class="project-img" aria-hidden="true"></div>
+            <div>
+              <h3 class="project-title"><a href="#">Portafolio web personal (en desarrollo) <span aria-hidden="true">↗</span></a></h3>
+              <p>Mi primer proyecto propio de front-end: diseñado en Figma, maquetado con HTML y CSS y versionado en GitHub.</p>
+            </div>
+          </li>
+          <li class="project">
+            <div class="project-img" aria-hidden="true"></div>
+            <div>
+              <h3 class="project-title"><a href="#">Cotizador de impresión (hojas de cálculo) <span aria-hidden="true">↗</span></a></h3>
+              <p>Reemplazó la tabla de precios impresa y redujo aprox. a la mitad el tiempo de cotización. Listas desplegables de equipo, material, gramaje y tamaño, y precios por rangos de cantidad.</p>
+            </div>
+          </li>
+          <li class="project">
+            <div class="project-img" aria-hidden="true"></div>
+            <div>
+              <h3 class="project-title"><a href="#">Herramienta de montaje para Illustrator (ExtendScript) <span aria-hidden="true">↗</span></a></h3>
+              <p>Automatiza el montaje de piezas, como stickers, para impresión: tamaños preestablecidos, escalado con proporción bloqueada e indicadores de PPI y peso del archivo. Diseñada por mí y desarrollada con apoyo de IA.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="container experience-link">
+      <a href="#experience">Ver experiencia <span aria-hidden="true">↗</span></a>
+    </div>
   </main>
+
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-row">
+        <div class="footer-brand">
+          <img class="footer-logo" src="img/icons/w-logo.svg" alt="Logo de Juan David Salazar">
+          <p>
+            <span class="footer-tag">Diseñado y programado por:</span><br>
+            Juan David Salazar © 2026 · Colombia
+          </p>
+        </div>
+        <a class="footer-email" href="mailto:jdavidsalazm@gmail.com">
+          <img src="img/icons/email.svg" alt="Correo electrónico">
+          jdavidsalazm@gmail.com
+        </a>
+      </div>
+      <p class="footer-tech">
+        Diseñado de forma libre en <strong>Figma</strong> y programado en <strong>Visual Studio Code</strong>.
+        Construido con <strong>HTML</strong>, <strong>CSS</strong> y <strong>JavaScript</strong>, y desplegado mediante <strong>Vercel</strong>.
+      </p>
+    </div>
+  </footer>
 </body>
 </html>
