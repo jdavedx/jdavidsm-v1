@@ -17,6 +17,13 @@
   --font-family: "Inter", system-ui, sans-serif;
   --max-width: 1100px;
   --hero-overflow: 150px;
+  --bg-rgb: 255 255 255;
+  --header-padding: 3rem;
+  --header-padding-compact: 0.75rem;
+  --logo-height: 5rem;
+  --logo-height-compact: 2.5rem;
+  --header-height: calc(var(--header-padding) * 2 + var(--logo-height));
+  --header-height-compact: calc(var(--header-padding-compact) * 2 + var(--logo-height-compact));
 }
 
 /* ============ Basic Reset ============ */
@@ -69,10 +76,15 @@ a:focus-visible {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-block: 3rem;
+  padding-block: var(--header-padding);
+  transition: padding-block 0.3s ease;
 }
 
-.logo svg { height: 5rem; width: auto; transition: transform 0.3s; }
+.logo svg {
+  height: var(--logo-height);
+  width: auto;
+  transition: height 0.3s ease, transform 0.3s ease;
+}
 .logo svg:hover { transform: scale(1.1); }
 
 .nav-list {
@@ -87,6 +99,32 @@ a:focus-visible {
 .nav-list a:hover {
   color: var(--color-primary);
   text-shadow: 0.5px 0 currentColor, -0.5px 0 currentColor;
+}
+
+@media (min-width: 769px) {
+  html { scroll-padding-top: var(--header-height-compact); }
+
+  body { padding-top: var(--header-height); }
+
+  .header {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 100;
+    background-color: transparent;
+    backdrop-filter: blur(0) saturate(1);
+    transition: background-color 0.3s ease, backdrop-filter 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .header.is-compact {
+    background-color: rgb(var(--bg-rgb) / 0.8);
+    backdrop-filter: blur(14px) saturate(1.4);
+    box-shadow:
+      0 1px 0 rgb(var(--primary-rgb) / 0.08),
+      0 10px 30px rgb(var(--primary-rgb) / 0.08);
+  }
+
+  .header.is-compact .container { padding-block: var(--header-padding-compact); }
+  .header.is-compact .logo svg { height: var(--logo-height-compact); }
 }
 
 /* ============ Hero ============ */
@@ -360,6 +398,9 @@ a:hover .arrow { transform: translate(0.15rem, -0.15rem); }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .header,
+  .header .container,
+  .logo svg,
   .job,
   .project,
   .job::before,
