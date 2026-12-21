@@ -11,6 +11,9 @@
   --color-footer: #3D3D3D;
   --color-footer-text: #E9E9E9;
   --color-footer-muted: #B0B0B0;
+  --color-highlight-border: #efeffc;
+  --primary-rgb: 54 54 192;
+  --radius-card: 28px;
   --font-family: "Inter", system-ui, sans-serif;
   --max-width: 1100px;
   --hero-overflow: 150px;
@@ -297,6 +300,53 @@ a:hover .arrow { transform: translate(0.15rem, -0.15rem); }
   max-width: 80ch;
   font-size: 0.9rem;
   color: var(--color-text-muted);
+}
+
+.job,
+.project {
+  position: relative;
+  isolation: isolate;
+  transition: opacity 0.3s ease;
+}
+
+.job::before,
+.project::before {
+  content: "";
+  position: absolute;
+  inset: -1rem -1.25rem;
+  z-index: -1;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--color-highlight-border);
+  background: linear-gradient(160deg, rgb(var(--primary-rgb) / 0.02), rgb(var(--primary-rgb) / 0.01));
+  backdrop-filter: blur(12px) saturate(1.4);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.9),
+    inset 1px 0 0 rgb(255 255 255 / 0.5),
+    0 2px 5px rgb(var(--primary-rgb) / 0.1);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+@media (hover: hover) {
+  .job:hover::before,
+  .project:hover::before,
+  .project:has(:focus-visible)::before {
+    opacity: 1;
+  }
+
+  .job-list:has(.job:hover) .job:not(:hover),
+  .project-list:has(.project:hover, a:focus-visible) .project:not(:hover, :has(:focus-visible)) {
+    opacity: 0.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .job,
+  .project,
+  .job::before,
+  .project::before {
+    transition: none;
+  }
 }
 
 /* ============ Footer ============ */
