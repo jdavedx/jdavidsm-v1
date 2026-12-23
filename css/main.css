@@ -654,6 +654,132 @@ a:hover .arrow {
   }
 }
 
+/* ============ Bento ============ */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text-subtle);
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--color-primary);
+}
+
+.back-arrow {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.back-link:hover .back-arrow {
+  transform: translateX(-0.2rem);
+}
+
+.case-header {
+  padding-block: 1.5rem 1rem;
+}
+
+.case-title {
+  margin-top: 1.5rem;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--color-primary);
+}
+
+.case-subtitle {
+  margin-top: 0.75rem;
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.case-body {
+  padding-block: 2rem;
+}
+
+.case-body-grid {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.case-meta {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+}
+
+.case-meta dt {
+  margin-bottom: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+}
+
+.case-meta dd {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.case-description {
+  display: grid;
+  gap: 1rem;
+  max-width: 65ch;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+}
+
+.case-note {
+  font-size: 0.85rem;
+  color: var(--color-text-subtle);
+}
+
+.case-gallery {
+  padding-block: 1rem 4rem;
+}
+
+.bento {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 14rem;
+  grid-auto-flow: dense;
+  gap: 1rem;
+}
+
+.bento-item {
+  overflow: hidden;
+  border-radius: 20px;
+  background: var(--color-surface);
+}
+
+.bento-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bento-item-large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.bento-item-tall {
+  grid-row: span 2;
+}
+
+.bento-item-wide {
+  grid-column: span 2;
+}
+
 /* ============ Footer ============ */
 .footer {
   margin-top: 5rem;
@@ -835,6 +961,21 @@ a:hover .arrow {
 
     .footer-tech {
       text-align: left;
+    }
+
+    .case-body-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.5rem;
+    }
+
+    .bento {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-auto-rows: 9rem;
+      gap: 0.75rem;
+    }
+
+    .case-gallery {
+      padding-bottom: 3rem;
     }
   }
 }
