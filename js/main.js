@@ -44,3 +44,40 @@ const updateActiveLink = () => {
 updateActiveLink();
 window.addEventListener("scroll", updateActiveLink, { passive: true });
 window.addEventListener("resize", updateActiveLink);
+
+const menuToggle = document.querySelector(".menu-toggle");
+const siteNav = document.getElementById("site-nav");
+const desktopQuery = window.matchMedia("(min-width: 769px)");
+
+const setMenuOpen = (isOpen) => {
+  header.classList.toggle("is-menu-open", isOpen);
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+};
+
+// Menu desktop toggle
+
+menuToggle.addEventListener("click", () => {
+  const willOpen = menuToggle.getAttribute("aria-expanded") !== "true";
+  setMenuOpen(willOpen);
+
+  if (willOpen) siteNav.querySelector("a").focus();
+});
+
+siteNav.addEventListener("click", (event) => {
+  if (event.target.closest("a")) setMenuOpen(false);
+});
+
+document.addEventListener("click", (event) => {
+  if (!header.contains(event.target)) setMenuOpen(false);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && header.classList.contains("is-menu-open")) {
+    setMenuOpen(false);
+    menuToggle.focus();
+  }
+});
+
+desktopQuery.addEventListener("change", (event) => {
+  if (event.matches) setMenuOpen(false);
+});
