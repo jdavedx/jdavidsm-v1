@@ -47,7 +47,7 @@ window.addEventListener("resize", updateActiveLink);
 
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNav = document.getElementById("site-nav");
-const desktopQuery = window.matchMedia("(min-width: 769px)");
+const desktopQuery = window.matchMedia("(min-width: 901px)");
 
 const setMenuOpen = (isOpen) => {
   header.classList.toggle("is-menu-open", isOpen);
