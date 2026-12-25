@@ -359,7 +359,9 @@ body {
 }
 
 .hero-description {
-  max-width: 40ch;
+  display: grid;
+  gap: 0.75rem;
+  max-width: 46ch;
   margin-bottom: 2rem;
   color: var(--color-text-muted);
 }
