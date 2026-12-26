@@ -48,16 +48,29 @@ const storeLanguage = (language) => {
     }
 };
 
+const getUrlLanguage = () => {
+  const urlLanguage = new URLSearchParams(window.location.search).get("lang");
+
+  return supportedLanguages.includes(urlLanguage) ? urlLanguage : null;
+};
+
 const getInitialLanguage = () => {
-    const urlLang = new URLSearchParams(window.location.search).get("lang");
-    
-    if (supportedLanguages.includes(urlLang)) return urlLang;
+  const urlLanguage = getUrlLanguage();
 
-    const stored = readStoredLanguage();
+  if (urlLanguage) return urlLanguage;
 
-    if (supportedLanguages.includes(stored)) return stored;
+  const stored = readStoredLanguage();
 
-    return navigator.language.toLowerCase().startsWith("en") ? "en" : "es";
+  if (supportedLanguages.includes(stored)) return stored;
+
+  return navigator.language.toLowerCase().startsWith("en") ? "en" : "es";
+};
+
+const updateUrl = (language) => {
+  const url = new URL(window.location.href);
+
+  url.searchParams.set("lang", language);
+  history.replaceState(null, "", url);
 };
 
 const collectSpanishTexts = () => {
@@ -109,6 +122,7 @@ const setLanguage = async (language) => {
     });
 
     storeLanguage(language);
+    updateUrl(language);
 };
 
 collectSpanishTexts();
@@ -117,4 +131,6 @@ languageButtons.forEach((button) => {
     button.addEventListener("click", () => setLanguage(button.dataset.language));
 });
 
-if (getInitialLanguage() === "en") setLanguage("en");
+const initialLanguage = getInitialLanguage();
+
+if (initialLanguage === "en" || getUrlLanguage()) setLanguage(initialLanguage);
