@@ -4,22 +4,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
+  <meta name="description" data-i18n-content="meta.description"
     content="Portafolio de Juan David Salazar: diseño gráfico y multimedial, y desarrollo front-end en formación. Proyectos, trayectoria y contacto.">
-  <title>Portafolio web personal | Juan David Salazar</title>
-  <meta name="description"
+  <title data-i18n="case.portfolio.title">Portafolio web personal | Juan David Salazar</title>
+  <meta name="description" data-i18n-content="case.portfolio.metaDescription"
     content="Mi primer proyecto propio de front-end: este portafolio, diseñado en Figma y maquetado a mano con HTML, CSS y JavaScript. Proyecto de Juan David Salazar.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/main.css">
   <script src="/js/main.js" defer></script>
+  <script src="/js/i18n.js" defer></script>
 </head>
 
 <body>
   <header class="header">
     <div class="container">
-      <a class="logo" href="/" aria-label="Juan David Salazar, inicio">
+      <a class="logo" href="#" aria-label="Juan David Salazar, inicio" data-i18n-aria-label="header.logoLabel">
         <svg viewBox="0 0 529.46 418.16" width="90" height="81" aria-hidden="true">
           <path
             d="M368.41,110.33c-8.87.16-17.29,4.92-21.15,12.91q-.45.93-.82,1.91c-2.66,6.99-3.86,13.96-3.86,22.57l-.03,216.5c0,14.92-6.04,28.37-15.81,38.15-9.75,9.75-23.26,15.79-38.18,15.79h-1.56l.03-276.63c0-9,1.47-17.91,4.7-28.94,7.31-24.78,25.77-43.04,51.01-51.9,9.81-3.45,20.2-4.97,30.6-5.16l28.94-.53c4.78-.09,9.57.05,14.31.72,10.05,1.42,19.97,4.44,29.64,8.98,22.39,10.49,39.13,29.48,45.95,52.02,3.98,13.21,4.28,24.81,4.54,35.01.27,10.19.48,18.26,4.22,24.93,4.36,7.8,13.3,8.97,18.24,8.97h.83l9.45-.24v47.09l-10.28-.24c-4.94,0-13.88,1.16-18.24,9-3.74,6.63-3.95,14.7-4.22,24.9-.26,10.19-.56,21.79-4.54,35.01-6.82,22.54-23.56,41.52-45.95,52.02-13.9,6.54-28.34,9.89-42.87,9.95l-15.67.06v-53.78l10.77-.03c5.29,0,11.18-1.17,18.47-3.68,13.49-4.63,22.13-15.87,23.11-30.04l.81-11.51,1.43-16.81c1.05-12.28,6.01-23.43,14.29-32.25,2.28-2.46,4.73-4.46,7.27-6.16-2.54-1.71-4.99-3.71-7.27-6.13-8.28-8.82-13.24-19.97-14.29-32.26l-1.43-16.65-.81-11.63c-.95-13.74-10.07-25.58-23.1-30.04-1.8-.62-3.51-1.16-5.15-1.63-2.29-.65-4.65-.93-7.03-.89L368.41,110.33Z"
@@ -32,18 +33,21 @@
       <div class="header-actions">
         <nav id="site-nav">
           <ul class="nav-list">
-            <li><a href="/#about">Sobre mí</a></li>
-            <li><a href="/#experience">Experiencia</a></li>
-            <li><a href="/#projects">Proyectos</a></li>
-            <li><a href="#contact">Contacto</a></li>
+            <li><a href="/#hero" data-i18n="nav.about">Sobre mí</a></li>
+            <li><a href="/#experience" data-i18n="nav.experience">Experiencia</a></li>
+            <li><a href="/#projects" data-i18n="nav.projects">Proyectos</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contacto</a></li>
           </ul>
         </nav>
         <div class="header-controls">
-          <div class="lang-switch" role="group" aria-label="Idioma">
-            <button class="lang-option" type="button" lang="es" aria-label="Español" aria-pressed="true">ES</button>
-            <button class="lang-option" type="button" lang="en" aria-label="English" aria-pressed="false">EN</button>
+          <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-aria-label="header.languageLabel">
+            <button class="lang-option" type="button" lang="es" aria-label="Español" aria-pressed="true"
+              data-language="es">ES</button>
+            <button class="lang-option" type="button" lang="en" aria-label="English" aria-pressed="false"
+              data-language="en">EN</button>
           </div>
-          <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Modo oscuro">
+          <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Modo oscuro"
+            data-i18n-aria-label="header.themeLabel">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
             </svg>
@@ -69,7 +73,8 @@
             <span class="theme-toggle-thumb"></span>
           </button>
         </div>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menú">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menú"
+          data-i18n-aria-label="header.menuLabel">
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path class="menu-icon-bars" d="M4 7h16M4 12h16M4 17h16" />
             <path class="menu-icon-close" d="M6 6l12 12M18 6L6 18" />
@@ -83,9 +88,10 @@
   <main>
     <section class="case-header">
       <div class="container">
-        <a class="back-link" href="/#projects"><span class="back-arrow" aria-hidden="true">←</span> Proyectos</a>
-        <h1 class="case-title">Portafolio web personal</h1>
-        <p class="case-subtitle">Mi primer proyecto propio de front-end: la web que estás visitando ahora mismo.</p>
+        <a class="back-link" href="/#projects"><span class="back-arrow" aria-hidden="true">←</span> <span
+            data-i18n="case.back">Proyectos</span></a>
+        <h1 class="case-title" data-i18n="case.portfolio.title">Portafolio web personal</h1>
+        <p class="case-subtitle" data-i18n="case.portfolio.subtitle">Mi primer proyecto propio de front-end: la web que estás visitando ahora mismo.</p>
       </div>
     </section>
 
@@ -93,16 +99,16 @@
       <div class="container case-body-grid">
         <dl class="case-meta">
           <div>
-            <dt>Rol</dt>
-            <dd>Diseño y desarrollo front-end</dd>
+            <dt data-i18n="case.meta.role">Rol</dt>
+            <dd data-i18n="case.portfolio.role">Diseño y desarrollo front-end</dd>
           </div>
           <div>
-            <dt>Periodo</dt>
-            <dd>2026 – en curso</dd>
+            <dt data-i18n="case.meta.period">Periodo</dt>
+            <dd data-i18n="case.portfolio.period">2026 – en curso</dd>
           </div>
           <div>
-            <dt>Herramientas</dt>
-            <dd>
+            <dt data-i18n="case.meta.tools">Herramientas</dt>
+            <dd data-i18n-html="case.portfolio.tools">
               <ul class="tag-list">
                 <li class="tag">Figma</li>
                 <li class="tag">HTML</li>
@@ -113,33 +119,33 @@
             </dd>
           </div>
         </dl>
-        <div class="case-description">
-          <p>Este sitio es mi primer proyecto propio de front-end. Lo diseñé en Figma con auto layout y lo maqueté a
+        <div class="case-description" data-i18n-html="case.personal-portfolio.description">
+          <p data-i18n="case.portfolio.p1">Este sitio es mi primer proyecto propio de front-end. Lo diseñé en Figma con auto layout y lo maqueté a
             mano con HTML, CSS y JavaScript, sin plantillas, y lo versiono con Git y GitHub.</p>
-          <p>Es responsive, con una barra de navegación fija que se compacta al hacer scroll, un indicador de la sección
+          <p data-i18n="case.portfolio.p2">Es responsive, con una barra de navegación fija que se compacta al hacer scroll, un indicador de la sección
             activa y un menú desplegable en móvil. Cuida la accesibilidad con HTML semántico, atributos ARIA y estados
             de foco visibles.</p>
-          <p>Cuenta con modo oscuro y la versión en inglés.</p>
+          <p data-i18n="case.portfolio.p3">Cuenta con modo oscuro y la versión en inglés.</p>
         </div>
       </div>
     </section>
 
     <section class="case-gallery">
       <div class="container">
-        <h2 class="visually-hidden">Galería del proyecto</h2>
+        <h2 class="visually-hidden" data-i18n="case.galleryTitle">Galería del proyecto</h2>
         <ul class="bento">
           <li class="bento-item bento-item-large"><img src="/img/projects/personal-portfolio/desktop-overview.webp"
-              alt="Vista general del portafolio en escritorio" loading="lazy"></li>
+              alt="Vista general del portafolio en escritorio" loading="lazy" data-i18n-alt="case.portfolio.alt1"></li>
           <li class="bento-item bento-item-tall"><img src="/img/projects/personal-portfolio/mobile-version.webp"
-              alt="Versión móvil del portafolio" loading="lazy"></li>
+              alt="Versión móvil del portafolio" loading="lazy" data-i18n-alt="case.portfolio.alt2"></li>
           <li class="bento-item"><img src="/img/projects/personal-portfolio/mobile-menu.webp"
-              alt="Menú desplegable del portafolio en móvil" loading="lazy"></li>
+              alt="Menú desplegable del portafolio en móvil" loading="lazy" data-i18n-alt="case.portfolio.alt3"></li>
           <li class="bento-item"><img src="/img/projects/personal-portfolio/figma-grid.webp"
-              alt="Cuadrícula de diseño del portafolio en Figma" loading="lazy"></li>
+              alt="Cuadrícula de diseño del portafolio en Figma" loading="lazy" data-i18n-alt="case.portfolio.alt4"></li>
           <li class="bento-item bento-item-wide"><img src="/img/projects/personal-portfolio/figma-design.webp"
-              alt="Diseño del portafolio en Figma" loading="lazy"></li>
+              alt="Diseño del portafolio en Figma" loading="lazy" data-i18n-alt="case.portfolio.alt5"></li>
           <li class="bento-item bento-item-wide"><img src="/img/projects/personal-portfolio/code-editor.webp"
-              alt="Código del portafolio en el editor" loading="lazy"></li>
+              alt="Código del portafolio en el editor" loading="lazy" data-i18n-alt="case.portfolio.alt6"></li>
         </ul>
       </div>
     </section>
@@ -159,7 +165,7 @@
               fill="#9C9C9C" />
           </svg>
           <p class="footer-brand-text">
-            <span class="footer-tag">Diseñado y programado por:</span><br>
+            <span class="footer-tag" data-i18n="footer.designedBy">Diseñado y programado por:</span><br>
             Juan David Salazar © 2026 · Colombia
           </p>
         </div>
@@ -172,7 +178,7 @@
           jdavidsalazm@gmail.com
         </a>
       </div>
-      <p class="footer-tech">
+      <p class="footer-tech" data-i18n-html="footer.tech">
         Diseñado de forma libre en <strong>Figma</strong> y programado en <strong>Visual Studio Code</strong>.
         Construido con <strong>HTML</strong>, <strong>CSS</strong> y <strong>JavaScript</strong>, y desplegado mediante
         <strong>Vercel</strong>.
