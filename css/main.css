@@ -2,11 +2,10 @@
 :root {
   color-scheme: light;
   --color-primary: #524bd9;
-  --color-primary-hover: #4648b8;
   --color-heading: #151a44;
   --color-text: #151a44;
   --color-text-muted: #696969;
-  --color-text-subtle: #696969;
+  --color-text-subtitle: #696969;
   --color-border: #D2D3D9;
   --color-bg: rgb(var(--bg-rgb));
   --color-surface: #d9d9d9;
@@ -17,6 +16,7 @@
   --color-hero-frame: linear-gradient(160deg, #ececfb, #d9d9d9);
   --color-hero-border: rgb(82 75 217 / 0.25);
   --color-hero-glow: 0 24px 60px rgb(82 75 217 / 0.18);
+  --color-hero-outline: rgb(82 75 217 / 0.25);
   --color-footer: #151a44;
   --color-footer-text: #ffffff;
   --color-footer-muted: #b1b1b1;
@@ -25,6 +25,8 @@
   --color-title-gradient: linear-gradient(90deg, #151a44 0%, #1e1e6e 100%);
   --color-section-gradient: linear-gradient(180deg, #151a44 0%, #1e1e6e 100%);
   --color-btn-gradient: linear-gradient(135deg, #524bd9, #4648b8);
+  --color-subtitle: #524bd9;
+  --color-text-personal: #696969;
   --primary-rgb: 82 75 217;
   --bg-rgb: 255 255 255;
   --radius-card: 28px;
@@ -43,15 +45,17 @@
   
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
     color-scheme: dark;
     --color-primary: #5049d5;
     --color-primary-hover: #645ee0;
     --color-heading: #a1a4e9;
-    --color-text: #dadada;
-    --color-text-muted: #b9b9bc;
-    --color-text-subtle: #71717c;
+    --color-text: #e8efff;
+    --color-text-muted: #e8efff;
+    --color-text-subtitle: #71717c;
+    --color-text-personal: #b7b7b7;
+    --color-subtitle: #a6a7ff;
+    --color-hero-outline: #4648b8;
     --color-border: #525676;
     --color-surface: #28317e;
     --color-tag-bg: #28317e;
@@ -75,14 +79,27 @@
   }
 }
 
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .logo svg path:first-child {
+    fill: #ffffff;
+  }
+
+  :root:not([data-theme="light"]) .logo svg path:last-child {
+    fill: #7579f5;
+  }
+}
+
 :root[data-theme="dark"] {
   color-scheme: dark;
   --color-primary: #5049d5;
   --color-primary-hover: #645ee0;
   --color-heading: #a1a4e9;
-  --color-text: #dadada;
-  --color-text-muted: #b9b9bc;
-  --color-text-subtle: #71717c;
+  --color-text: #e8efff;
+  --color-text-muted: #e8efff;
+  --color-text-subtitle: #71717c;
+  --color-text-personal: #b7b7b7;
+  --color-subtitle: #a6a7ff;
+  --color-hero-outline: #4648b8;
   --color-border: #525676;
   --color-surface: #28317e;
   --color-tag-bg: #28317e;
@@ -105,6 +122,16 @@
   --color-section-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
 }
 
+/* ============ Variables - Logo ============ */
+:root[data-theme="dark"] .logo svg path:first-child {
+  fill: #ffffff;
+}
+
+:root[data-theme="dark"] .logo svg path:last-child {
+  fill: #7579f5;
+}
+
+/* ============ Variables -Text Gradient ============ */
 .text-gradient {
   background: var(--color-title-gradient);
   -webkit-background-clip: text;
@@ -226,7 +253,7 @@ button {
   display: flex;
   gap: clamp(1.5rem, 5vw, 5rem);
   font-size: 1.125rem;
-  color: var(--color-text-subtle);
+  color: var(--color-text);
 }
 
 .nav-list a {
@@ -364,7 +391,7 @@ button {
   justify-content: center;
   width: 2.5rem;
   height: 2.5rem;
-  border: 2px solid var(--color-text-subtle);
+  border: 2px solid var(--color-text-subtile);
   border-radius: 50%;
   color: var(--color-primary);
   transition: border-color 0.25s ease;
@@ -458,7 +485,7 @@ body {
   margin-bottom: 0.75rem;
   font-size: 1.375rem;
   font-weight: 600;
-  color: var(--color-primary);
+  color: var(--color-subtitle);
 }
 
 .hero-description {
@@ -467,6 +494,10 @@ body {
   max-width: 46ch;
   margin-bottom: 2rem;
   color: var(--color-text-muted);
+}
+
+.hero-description p:last-child {
+  color: var(--color-text-personal);
 }
 
 .hero-buttons {
@@ -520,6 +551,8 @@ body {
   border: 1px solid var(--color-hero-border);
   border-radius: 40px;
   box-shadow: var(--color-hero-glow);
+  outline: 1.5px solid var(--color-hero-outline);
+  outline-offset: 8px;
 }
 
 .hero-img {
@@ -577,7 +610,7 @@ a:hover .social-icon {
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--color-text-subtle);
+  color: var(--color-text-subtitle);
 }
 
 .job-title {
@@ -593,7 +626,7 @@ a:hover .social-icon {
 .job-meta {
   margin-bottom: 0.75rem;
   font-size: 0.9rem;
-  color: var(--color-text-subtle);
+  color: var(--color-text-subtitle);
 }
 
 .job-details {
@@ -775,7 +808,7 @@ a:hover .arrow {
   gap: 0.5rem;
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--color-text-subtle);
+  color: var(--color-text-subtitle);
   transition: color 0.2s ease;
 }
 
@@ -838,7 +871,7 @@ a:hover .arrow {
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--color-text-subtle);
+  color: var(--color-text-subtitle);
 }
 
 .case-meta dd {
@@ -859,7 +892,7 @@ a:hover .arrow {
 
 .case-note {
   font-size: 0.85rem;
-  color: var(--color-text-subtle);
+  color: var(--color-text-subtitle);
 }
 
 .case-gallery {
