@@ -81,3 +81,32 @@ document.addEventListener("keydown", (event) => {
 desktopQuery.addEventListener("change", (event) => {
   if (event.matches) setMenuOpen(false);
 });
+
+const themeToggle = document.querySelector(".theme-toggle");
+const themeStorageKey = "theme";
+const systemDarkQuery = window.matchMedia("(prefers-color-scheme: dark)");
+
+const getEffectiveTheme = () => {
+  const manual = document.documentElement.dataset.theme;
+  if (manual === "dark" || manual === "light") return manual;
+  return systemDarkQuery.matches ? "dark" : "light";
+};
+
+const syncThemeToggle = () => {
+  themeToggle.setAttribute("aria-checked", String(getEffectiveTheme() === "dark"));
+};
+
+syncThemeToggle();
+
+themeToggle.addEventListener("click", () => {
+  const next = getEffectiveTheme() === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  try {
+    localStorage.setItem(themeStorageKey, next);
+  } catch {}
+  syncThemeToggle();
+});
+
+systemDarkQuery.addEventListener("change", () => {
+  if (!document.documentElement.dataset.theme) syncThemeToggle();
+});
