@@ -45,7 +45,7 @@
               data-language="en">EN</button>
           </div>
           <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Modo oscuro"
-            data-i18n-aria-label="header.themeLabel"> 
+            data-i18n-aria-label="header.themeLabel">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
             </svg>
@@ -86,7 +86,7 @@
     <section id="hero" class="hero">
       <div class="container hero-grid">
         <div class="hero-content">
-          <h1>Juan David Salazar</h1>
+          <h1 class="text-gradient">Juan David Salazar</h1>
           <p class="hero-subtitle" data-i18n="hero.subtitle">Diseñador Gráfico y Multimedial</p>
           <div class="hero-description">
             <p data-i18n="hero.description.professional">Diseño visual, video y producción de impresión. Hoy trabajo en
@@ -111,6 +111,12 @@
               <a href="https://github.com/jdavedx" target="_blank" rel="noopener noreferrer"
                 aria-label="GitHub (se abre en una pestaña nueva)" data-i18n-aria-label="social.github">
                 <svg class="social-icon" viewBox="0 0 35 35" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="icons-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                      <stop offset="0%" stop-color="#BEC0FF" />
+                      <stop offset="100%" stop-color="#9093DD" />
+                    </linearGradient>
+                  </defs>
                   <path
                     d="M17.5145 0C7.82942 0 0 7.88715 0 17.6446C0 25.4443 5.01658 32.0465 11.9759 34.3833C12.846 34.559 13.1647 34.0036 13.1647 33.5365C13.1647 33.1274 13.136 31.7253 13.136 30.2644C8.26393 31.3163 7.24936 28.1611 7.24936 28.1611C6.46638 26.1161 5.30626 25.5906 5.30626 25.5906C3.71162 24.5097 5.42241 24.5097 5.42241 24.5097C7.19128 24.6265 8.11946 26.3208 8.11946 26.3208C9.68505 29.0082 12.2079 28.2489 13.2228 27.7814C13.3676 26.6421 13.8319 25.8533 14.3248 25.4152C10.439 25.0062 6.35059 23.4872 6.35059 16.7096C6.35059 14.7816 7.04609 13.2042 8.14814 11.9773C7.97426 11.5393 7.36516 9.72772 8.32237 7.30314C8.32237 7.30314 9.80121 6.83565 13.1357 9.11431C14.5633 8.72808 16.0356 8.5316 17.5145 8.52995C18.9933 8.52995 20.5008 8.73465 21.8929 9.11431C25.2277 6.83565 26.7066 7.30314 26.7066 7.30314C27.6638 9.72772 27.0543 11.5393 26.8805 11.9773C28.0116 13.2042 28.6784 14.7816 28.6784 16.7096C28.6784 23.4872 24.59 24.9768 20.6751 25.4152C21.3132 25.9702 21.8639 27.0217 21.8639 28.687C21.8639 31.0531 21.8352 32.9521 21.8352 33.5361C21.8352 34.0036 22.1543 34.559 23.024 34.3836C29.9833 32.0462 34.9999 25.4443 34.9999 17.6446C35.0286 7.88715 27.1705 0 17.5145 0Z" />
                 </svg>
@@ -154,7 +160,7 @@
 
     <section id="experience" class="group">
       <div class="container">
-        <h2 data-i18n="experience.title">Experiencia</h2>
+        <h2 data-i18n="experience.title" class="section-title text-gradient text-gradient--subtitle">Experiencia</h2>
         <ul class="job-list">
           <li class="job">
             <p class="job-date"><time datetime="2024-03">Mar 2024</time> — <span
@@ -184,11 +190,10 @@
             </div>
           </li>
           <li class="job">
-            <p class="job-date"><time datetime="2023-02">Feb 2023</time> — <time
-                datetime="2023-07">Jul 2023</time></p>
+            <p class="job-date"><time datetime="2023-02">Feb 2023</time> — <time datetime="2023-07">Jul 2023</time></p>
             <div>
-              <h3 class="job-title"><span data-i18n="experience.role.designerEditor">Diseñador Gráfico y Editor de video</span> · <span
-                  class="job-company">Privilege Events</span></h3>
+              <h3 class="job-title"><span data-i18n="experience.role.designerEditor">Diseñador Gráfico y Editor de
+                  video</span> · <span class="job-company">Privilege Events</span></h3>
               <p class="job-meta" data-i18n="experience.privilege.location">Barcelona (remoto) · Freelance</p>
               <ul class="job-details">
                 <li data-i18n="experience.privilege.bullet1">Diseñé piezas promocionales orientadas a aumentar la
@@ -210,9 +215,11 @@
             <p class="job-date"><time datetime="2022-01" data-i18n="experience.date.jan2022">Ene 2022</time> — <time
                 datetime="2023-12" data-i18n="experience.date.dec2023">Dic 2023</time></p>
             <div>
-              <h3 class="job-title"><span data-i18n="experience.role.designerEditor">Diseñador Gráfico y Editor de video</span> · <span class="job-company">José María
+              <h3 class="job-title"><span data-i18n="experience.role.designerEditor">Diseñador Gráfico y Editor de
+                  video</span> · <span class="job-company">José María
                   Corella</span></h3>
-              <p class="job-meta" data-i18n="experience.corella.location">Estética Dental &amp; Ortodoncia · Pasto, Nariño (híbrido) · Freelance</p>
+              <p class="job-meta" data-i18n="experience.corella.location">Estética Dental &amp; Ortodoncia · Pasto,
+                Nariño (híbrido) · Freelance</p>
               <ul class="job-details">
                 <li data-i18n="experience.corella.bullet1">Dos años como diseñador de referencia del consultorio, de la
                   identidad visual al video y al tríptico
@@ -240,7 +247,7 @@
     <div id="projects">
       <section class="group">
         <div class="container">
-          <h2 data-i18n="projects.design">Diseño</h2>
+          <h2 data-i18n="projects.design" class="section-title text-gradient text-gradient--subtitle">Diseño</h2>
           <ul class="project-list">
             <li class="project">
               <img class="project-img" src="img/projects/caciques-cannabicos.webp"
@@ -248,31 +255,36 @@
               <div>
                 <h3 class="project-title"><a href="/projects/caciques-cannabicos.html">Caciques Cannabicos <span
                       class="arrow" aria-hidden="true">↗</span></a></h3>
-                <p data-i18n="projects.caciques.description">Material gráfico y sitio web para una marca local del sector del cannabis. Proyecto en curso, con
+                <p data-i18n="projects.caciques.description">Material gráfico y sitio web para una marca local del
+                  sector del cannabis. Proyecto en curso, con
                   varias piezas que se irán sumando.</p>
               </div>
             </li>
             <li class="project">
               <img class="project-img" src="img/projects/la-marenita.webp"
-                alt="Propuesta de identidad gráfica de La Marenita" loading="lazy" data-i18n-alt="projects.marenita.alt">
+                alt="Propuesta de identidad gráfica de La Marenita" loading="lazy"
+                data-i18n-alt="projects.marenita.alt">
               <div>
                 <h3 class="project-title"><a href="/projects/la-marenita.html"><span
                       data-i18n="projects.marenita.title">La Marenita (en proceso)</span> <span class="arrow"
                       aria-hidden="true">↗</span></a></h3>
-                <p data-i18n="projects.marenita.description">Identidad gráfica para un emprendimiento, desde el nombre: definición del naming, logotipo y manual
+                <p data-i18n="projects.marenita.description">Identidad gráfica para un emprendimiento, desde el nombre:
+                  definición del naming, logotipo y manual
                   de
                   identidad básico.</p>
               </div>
             </li>
             <li class="project">
               <img class="project-img" src="img/projects/jose-maria-corella.webp"
-                alt="Piezas de identidad visual de José María Corella" loading="lazy" data-i18n-alt="projects.corella.alt">
+                alt="Piezas de identidad visual de José María Corella" loading="lazy"
+                data-i18n-alt="projects.corella.alt">
               <div>
                 <h3 class="project-title"><a href="/projects/jose-maria-corella.html">José María Corella <span
                       class="project-sub" data-i18n="projects.corella.subtitle">• Estética Dental
                       &amp;
                       Ortodoncia</span> <span class="arrow" aria-hidden="true">↗</span></a></h3>
-                <p data-i18n="projects.corella.description">Dos años como diseñador del consultorio: identidad visual, un video promocional con animación gráfica
+                <p data-i18n="projects.corella.description">Dos años como diseñador del consultorio: identidad visual,
+                  un video promocional con animación gráfica
                   por categoría de servicio y papelería (tarjetas, tríptico y hoja membrete).</p>
               </div>
             </li>
@@ -282,35 +294,43 @@
 
       <section class="group">
         <div class="container">
-          <h2 data-i18n="projects.development">Desarrollo</h2>
+          <h2 data-i18n="projects.development" class="section-title text-gradient text-gradient--subtitle">Desarrollo</h2>
           <ul class="project-list">
             <li class="project">
               <img class="project-img" src="img/projects/personal-portfolio.webp"
                 alt="Captura del portafolio web personal" loading="lazy" data-i18n-alt="projects.portfolio.alt">
               <div>
-                <h3 class="project-title"><a href="/projects/personal-portfolio.html"><span data-i18n="projects.portfolio.title">Portafolio web personal (en
-                    desarrollo)</span> <span class="arrow" aria-hidden="true">↗</span></a></h3>
-                <p data-i18n="projects.portfolio.description">Mi primer proyecto propio de front-end: diseñado en Figma, maquetado con HTML y CSS y versionado en
+                <h3 class="project-title"><a href="/projects/personal-portfolio.html"><span
+                      data-i18n="projects.portfolio.title">Portafolio web personal (en
+                      desarrollo)</span> <span class="arrow" aria-hidden="true">↗</span></a></h3>
+                <p data-i18n="projects.portfolio.description">Mi primer proyecto propio de front-end: diseñado en Figma,
+                  maquetado con HTML y CSS y versionado en
                   GitHub.</p>
               </div>
             </li>
             <li class="project">
               <img class="project-img" src="img/projects/print-quote-calculator.webp"
-                alt="Captura del cotizador de impresión en hojas de cálculo" loading="lazy" data-i18n-alt="projects.quoteTool.alt">
+                alt="Captura del cotizador de impresión en hojas de cálculo" loading="lazy"
+                data-i18n-alt="projects.quoteTool.alt">
               <div>
-                <h3 class="project-title"><a href="/projects/print-quote-calculator.html"><span data-i18n="projects.quoteTool.title">Cotizador de impresión (hojas
-                    de cálculo)</span> <span class="arrow" aria-hidden="true">↗</span></a></h3>
-                <p data-i18n="projects.quoteTool.description">Reemplazó la tabla de precios impresa y redujo aprox. a la mitad el tiempo de cotización. Listas
+                <h3 class="project-title"><a href="/projects/print-quote-calculator.html"><span
+                      data-i18n="projects.quoteTool.title">Cotizador de impresión (hojas
+                      de cálculo)</span> <span class="arrow" aria-hidden="true">↗</span></a></h3>
+                <p data-i18n="projects.quoteTool.description">Reemplazó la tabla de precios impresa y redujo aprox. a la
+                  mitad el tiempo de cotización. Listas
                   desplegables de equipo, material, gramaje y tamaño, y precios por rangos de cantidad.</p>
               </div>
             </li>
             <li class="project">
               <img class="project-img" src="img/projects/illustrator-layout-tool.webp"
-                alt="Interfaz de la herramienta de montaje para Illustrator" loading="lazy" data-i18n-alt="projects.layoutTool.alt">
+                alt="Interfaz de la herramienta de montaje para Illustrator" loading="lazy"
+                data-i18n-alt="projects.layoutTool.alt">
               <div>
-                <h3 class="project-title"><a href="/projects/illustrator-layout-tool.html"><span data-i18n="projects.layoutTool.title">Herramienta de montaje para
-                    Illustrator (ExtendScript)</span> <span class="arrow" aria-hidden="true">↗</span></a></h3>
-                <p data-i18n="projects.layoutTool.description">Automatiza el montaje de piezas, como stickers, para impresión: tamaños preestablecidos, escalado con
+                <h3 class="project-title"><a href="/projects/illustrator-layout-tool.html"><span
+                      data-i18n="projects.layoutTool.title">Herramienta de montaje para
+                      Illustrator (ExtendScript)</span> <span class="arrow" aria-hidden="true">↗</span></a></h3>
+                <p data-i18n="projects.layoutTool.description">Automatiza el montaje de piezas, como stickers, para
+                  impresión: tamaños preestablecidos, escalado con
                   proporción bloqueada e indicadores de PPI y peso del archivo. Diseñada por mí y desarrollada con apoyo
                   de IA.</p>
               </div>
