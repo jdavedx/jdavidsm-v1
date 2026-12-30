@@ -14,9 +14,6 @@
   --color-tag-text: #1e1e6e;
   --color-nav-active-bg: #ececfb;
   --color-nav-active-text: #1e1e6e;
-  --color-btn-gradient: linear-gradient(135deg, #524bd9, #4648b8);
-  --color-title-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
-  --color-section-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
   --color-hero-frame: linear-gradient(160deg, #ececfb, #d9d9d9);
   --color-hero-border: rgb(82 75 217 / 0.25);
   --color-hero-glow: 0 24px 60px rgb(82 75 217 / 0.18);
@@ -24,6 +21,10 @@
   --color-footer-text: #ffffff;
   --color-footer-muted: #b1b1b1;
   --color-highlight-border: #ececfb;
+  --color-primary-hover: #645ee0;
+  --color-title-gradient: linear-gradient(90deg, #151a44 0%, #1e1e6e 100%);
+  --color-section-gradient: linear-gradient(180deg, #151a44 0%, #1e1e6e 100%);
+  --color-btn-gradient: linear-gradient(135deg, #524bd9, #4648b8);
   --primary-rgb: 82 75 217;
   --bg-rgb: 255 255 255;
   --radius-card: 28px;
@@ -37,6 +38,9 @@
   --header-height: calc(var(--header-padding) * 2 + var(--logo-height));
   --header-height-compact: calc(var(--header-padding-compact) * 2 + var(--logo-height-compact));
   --gutter: clamp(1.5rem, 5vw, 4rem);
+  --icon-grad-start: #524bd9;
+  --icon-grad-end: #4648b8;
+  
 }
 
 @media (prefers-color-scheme: dark) {
@@ -64,6 +68,10 @@
     --color-highlight-border: rgb(161 164 233 / 0.2);
     --primary-rgb: 161 164 233;
     --bg-rgb: 10 11 32;
+    --color-title-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
+    --color-section-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
+    --icon-grad-start: #d3d5ff;
+    --icon-grad-end: #8a8ee0;
   }
 }
 
@@ -91,6 +99,10 @@
   --color-highlight-border: rgb(161 164 233 / 0.2);
   --primary-rgb: 161 164 233;
   --bg-rgb: 10 11 32;
+  --icon-grad-start: #d3d5ff;
+  --icon-grad-end: #8a8ee0;
+  --color-title-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
+  --color-section-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
 }
 
 .text-gradient {
@@ -518,6 +530,14 @@ body {
   height: 1.8rem;
   fill: url(#icons-gradient);
   transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.social-icon stop:first-child {
+  stop-color: var(--icon-grad-start);
+}
+
+.social-icon stop:last-child {
+  stop-color: var(--icon-grad-end);
 }
 
 a:hover .social-icon {
