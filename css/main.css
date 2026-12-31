@@ -991,7 +991,8 @@ a:focus-visible .arrow {
   margin-top: 5rem;
   padding-block: 3rem;
   background: var(--color-footer);
-  color: var(--text-footer);
+  border-top: 1px solid #2c2e92;
+  color: #FFFFFF;
   font-size: 0.9rem;
 }
 
@@ -1001,7 +1002,7 @@ a:focus-visible .arrow {
   justify-content: space-between;
   align-items: center;
   gap: 1.5rem 3rem;
-  padding-block: 0 1.5rem;
+  padding-block: 0 2rem;
 }
 
 .footer-brand {
@@ -1016,19 +1017,28 @@ a:focus-visible .arrow {
   width: auto;
 }
 
+.footer-logo path:first-child {
+  fill: #FFFFFF;
+}
+
+.footer-logo path:last-child {
+  fill: #4648B8;
+}
+
 .footer-brand-text {
   font-size: 0.9rem;
-  color: var(--text-footer);
+  color: #FFFFFF;
 }
 
 .footer-brand-text .footer-tag {
-  color: var(--text-footer-muted);
+  color: #878FB3;
 }
 
 .footer-email {
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
+  color: #FFFFFF;
 }
 
 .footer-email svg {
@@ -1042,16 +1052,16 @@ a:focus-visible .arrow {
 
 .footer-tech {
   text-align: center;
-  margin-top: 1rem;
-  padding-top: 1rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #2c2e92;
   font-size: 0.85rem;
-  color: var(--text-footer);
+  color: #878FB3;
 }
 
 .footer-tech strong {
   font-weight: 700;
-  color: var(--text-footer);
+  color: #FFFFFF;
 }
 
 /* ============ Mobile ============ */
