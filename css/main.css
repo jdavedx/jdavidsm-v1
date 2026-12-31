@@ -16,8 +16,8 @@
   --text-display-gradient: linear-gradient(90deg, #151a44 0%, #1e1e6e 100%);
   --text-headline-gradient: linear-gradient(180deg, #151a44 0%, #1e1e6e 100%);
   --text-heading: #151a44;
-  --text-title: #15165D;
-  --text-subtitle: #524bd9;
+  --text-title: #2424ab;
+  --text-subtitle: #2424ab;
 
   --text-body: #868686;
   --text-body-secondary: #696969;
@@ -27,7 +27,7 @@
   --text-nav-active: #1e1e6e;
   --bg-nav-active: #e0e0ff;
 
-  --text-control-inactive: #696969;
+  --text-control-inactive: #868686;
   --text-meta: #696969;
   --text-tag: #1e1e6e;
   --bg-tag: #ececfb;
@@ -71,10 +71,11 @@
     --color-footer: #12163c;
 
     --text-display-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
-    --text-headline-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
-    --text-heading: #a1a4e9;
-    --text-title: #e8efff;
-    --text-subtitle: #a6a7ff;
+  --text-headline-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
+  --text-heading: #a1a4e9;
+  --text-title: #827bff;
+  --text-title-muted: #C5C8FF;
+  --text-subtitle: #827bff;
 
     --text-body: #e8efff;
     --text-body-secondary: #b7b7b7;
@@ -93,10 +94,10 @@
     --text-footer-muted: #b9b9bc;
 
     --color-btn-gradient: linear-gradient(135deg, #5049d5, #28317e);
-    --color-hero-frame: linear-gradient(160deg, #5049d5, #12163c);
+    --color-hero-frame: linear-gradient(-30deg, #373298, #1D1B50);
     --color-hero-border: rgb(161 164 233 / 0.35);
     --color-hero-glow: 0 24px 70px rgb(80 73 213 / 0.35);
-    --color-hero-outline: #4648b8;
+    --color-hero-outline: #4648B8;
     --icon-grad-start: #d3d5ff;
     --icon-grad-end: #8a8ee0;
   }
@@ -119,25 +120,26 @@
   --color-primary: #5049d5;
   --color-primary-hover: #645ee0;
   --color-surface: #28317e;
-  --color-border: #525676;
+  --color-border: #60679e;
   --color-highlight-border: rgb(161 164 233 / 0.2);
   --color-footer: #12163c;
 
   --text-display-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
   --text-headline-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
   --text-heading: #a1a4e9;
-  --text-title: #e8efff;
-  --text-subtitle: #a6a7ff;
+  --text-title: #827bff;
+  --text-title-muted: #C5C8FF;
+  --text-subtitle: #827bff;
 
   --text-body: #e8efff;
   --text-body-secondary: #b7b7b7;
   --text-body-description: #e8efff;
 
-  --text-nav: #e8efff;
+  --text-nav: #60679e;
   --text-nav-active: #ffffff;
   --bg-nav-active: #28317e;
 
-  --text-control-inactive: #71717c;
+  --text-control-inactive: #60679e;
   --text-meta: #71717c;
   --text-tag: #dadada;
   --bg-tag: #28317e;
@@ -146,10 +148,10 @@
   --text-footer-muted: #b9b9bc;
 
   --color-btn-gradient: linear-gradient(135deg, #5049d5, #28317e);
-  --color-hero-frame: linear-gradient(160deg, #5049d5, #12163c);
-  --color-hero-border: rgb(161 164 233 / 0.35);
+  --color-hero-frame: linear-gradient(-30deg, #373298, #1D1B50);
+  --color-hero-border: rgb(70 82 184 / 0.35);
   --color-hero-glow: 0 24px 70px rgb(80 73 213 / 0.35);
-  --color-hero-outline: #4648b8;
+  --color-hero-outline: #4648B8;
   --icon-grad-start: #d3d5ff;
   --icon-grad-end: #8a8ee0;
 }
@@ -311,7 +313,7 @@ button {
 
 .nav-list a[aria-current="true"] {
   color: var(--text-nav-active);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .nav-list a[aria-current="true"]::before {
@@ -363,7 +365,7 @@ button {
 }
 
 .lang-switch:hover {
-  border-color: var(--color-primary);
+  border-color: var(--text-heading);
 }
 
 .lang-option[aria-pressed="true"] {
@@ -387,7 +389,7 @@ button {
 }
 
 .theme-toggle:hover {
-  border-color: var(--color-primary);
+  border-color: var(--text-heading);
 }
 
 .theme-toggle svg {
@@ -736,7 +738,7 @@ a:hover .social-icon {
   margin: 0.25rem 0 0.5rem;
   font-size: 1.125rem;
   font-weight: 700;
-  color: var(--text-title);
+  color: var(--text-heading);
 }
 
 .project-title a {
@@ -744,7 +746,7 @@ a:hover .social-icon {
 }
 
 .project-title a:hover {
-  color: var(--color-primary);
+  color: var(--text-subtitle);
 }
 
 .project-title a::after {
@@ -771,7 +773,7 @@ a:hover .arrow {
 .project p {
   max-width: 80ch;
   font-size: 0.9rem;
-  color: var(--text-body);
+  color: var(--text-body-description);
 }
 
 .job,
