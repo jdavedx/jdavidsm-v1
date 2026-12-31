@@ -758,12 +758,17 @@ a:hover .social-icon {
 
 .arrow {
   display: inline-block;
-  margin-left: 0.25rem;
-  transition: transform 0.1s ease-in-out;
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+  margin-left: 0rem;
+  vertical-align: -0.3rem;
+  transition: transform 0.2s ease;
 }
 
-a:hover .arrow {
-  transform: translate(0.15rem, -0.15rem);
+a:hover .arrow,
+a:focus-visible .arrow {
+  transform: translate(0.2rem, -0.2rem);
 }
 
 .project-sub {
