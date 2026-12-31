@@ -1,36 +1,50 @@
-/* ============ Variables ============ */
+/* ============ Root ============ */
 :root {
   color-scheme: light;
+
+  --primary-rgb: 82 75 217;
+  --bg-rgb: 255 255 255;
+
   --color-primary: #524bd9;
-  --color-heading: #151a44;
-  --color-text: #151a44;
-  --color-text-muted: #696969;
-  --color-text-subtitle: #696969;
-  --color-border: #D2D3D9;
+  --color-primary-hover: #645ee0;
   --color-bg: rgb(var(--bg-rgb));
   --color-surface: #d9d9d9;
-  --color-tag-bg: #ececfb;
-  --color-tag-text: #1e1e6e;
-  --color-nav-active-bg: #e0e0ff;
-  --color-nav-active-text: #1e1e6e;
+  --color-border: #D2D3D9;
+  --color-highlight-border: #ececfb;
+  --color-footer: #151a44;
+
+  --text-display-gradient: linear-gradient(90deg, #151a44 0%, #1e1e6e 100%);
+  --text-headline-gradient: linear-gradient(180deg, #151a44 0%, #1e1e6e 100%);
+  --text-heading: #151a44;
+  --text-title: #15165D;
+  --text-subtitle: #524bd9;
+
+  --text-body: #868686;
+  --text-body-secondary: #696969;
+  --text-body-description: #3F3F3F;
+
+  --text-nav: #868686;
+  --text-nav-active: #1e1e6e;
+  --bg-nav-active: #e0e0ff;
+
+  --text-control-inactive: #696969;
+  --text-meta: #696969;
+  --text-tag: #1e1e6e;
+  --bg-tag: #ececfb;
+
+  --text-footer: #ffffff;
+  --text-footer-muted: #b1b1b1;
+
+  --color-btn-gradient: linear-gradient(135deg, #524bd9, #4648b8);
   --color-hero-frame: linear-gradient(160deg, #ececfb, #d9d9d9);
   --color-hero-border: rgb(82 75 217 / 0.25);
   --color-hero-glow: 0 24px 60px rgb(82 75 217 / 0.18);
   --color-hero-outline: rgb(82 75 217 / 0.25);
-  --color-footer: #151a44;
-  --color-footer-text: #ffffff;
-  --color-footer-muted: #b1b1b1;
-  --color-highlight-border: #ececfb;
-  --color-primary-hover: #645ee0;
-  --color-title-gradient: linear-gradient(90deg, #151a44 0%, #1e1e6e 100%);
-  --color-section-gradient: linear-gradient(180deg, #151a44 0%, #1e1e6e 100%);
-  --color-btn-gradient: linear-gradient(135deg, #524bd9, #4648b8);
-  --color-subtitle: #524bd9;
-  --color-text-personal: #696969;
-  --primary-rgb: 82 75 217;
-  --bg-rgb: 255 255 255;
-  --radius-card: 28px;
+  --icon-grad-start: #524bd9;
+  --icon-grad-end: #4648b8;
+
   --font-family: "Inter", system-ui, sans-serif;
+  --radius-card: 28px;
   --max-width: 1100px;
   --hero-overflow: 150px;
   --header-padding: 3rem;
@@ -40,46 +54,53 @@
   --header-height: calc(var(--header-padding) * 2 + var(--logo-height));
   --header-height-compact: calc(var(--header-padding-compact) * 2 + var(--logo-height-compact));
   --gutter: clamp(1.5rem, 5vw, 4rem);
-  --icon-grad-start: #524bd9;
-  --icon-grad-end: #4648b8;
-  
 }
 
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
     color-scheme: dark;
+
+    --primary-rgb: 161 164 233;
+    --bg-rgb: 10 11 32;
+
     --color-primary: #5049d5;
     --color-primary-hover: #645ee0;
-    --color-heading: #a1a4e9;
-    --color-text: #e8efff;
-    --color-text-muted: #e8efff;
-    --color-text-subtitle: #71717c;
-    --color-text-personal: #b7b7b7;
-    --color-subtitle: #a6a7ff;
-    --color-hero-outline: #4648b8;
-    --color-border: #525676;
     --color-surface: #28317e;
-    --color-tag-bg: #28317e;
-    --color-tag-text: #dadada;
-    --color-nav-active-bg: #28317e;
-    --color-nav-active-text: #ffffff;
+    --color-border: #525676;
+    --color-highlight-border: rgb(161 164 233 / 0.2);
+    --color-footer: #12163c;
+
+    --text-display-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
+    --text-headline-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
+    --text-heading: #a1a4e9;
+    --text-title: #e8efff;
+    --text-subtitle: #a6a7ff;
+
+    --text-body: #e8efff;
+    --text-body-secondary: #b7b7b7;
+    --text-body-description: #e8efff;
+
+    --text-nav: #e8efff;
+    --text-nav-active: #ffffff;
+    --bg-nav-active: #28317e;
+
+    --text-control-inactive: #71717c;
+    --text-meta: #71717c;
+    --text-tag: #dadada;
+    --bg-tag: #28317e;
+
+    --text-footer: #dadada;
+    --text-footer-muted: #b9b9bc;
+
     --color-btn-gradient: linear-gradient(135deg, #5049d5, #28317e);
     --color-hero-frame: linear-gradient(160deg, #5049d5, #12163c);
     --color-hero-border: rgb(161 164 233 / 0.35);
     --color-hero-glow: 0 24px 70px rgb(80 73 213 / 0.35);
-    --color-footer: #12163c;
-    --color-footer-text: #dadada;
-    --color-footer-muted: #b9b9bc;
-    --color-highlight-border: rgb(161 164 233 / 0.2);
-    --primary-rgb: 161 164 233;
-    --bg-rgb: 10 11 32;
-    --color-title-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
-    --color-section-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
+    --color-hero-outline: #4648b8;
     --icon-grad-start: #d3d5ff;
     --icon-grad-end: #8a8ee0;
   }
-}
 
-@media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .logo svg path:first-child {
     fill: #ffffff;
   }
@@ -91,38 +112,48 @@
 
 :root[data-theme="dark"] {
   color-scheme: dark;
+
+  --primary-rgb: 161 164 233;
+  --bg-rgb: 10 11 32;
+
   --color-primary: #5049d5;
   --color-primary-hover: #645ee0;
-  --color-heading: #a1a4e9;
-  --color-text: #e8efff;
-  --color-text-muted: #e8efff;
-  --color-text-subtitle: #71717c;
-  --color-text-personal: #b7b7b7;
-  --color-subtitle: #a6a7ff;
-  --color-hero-outline: #4648b8;
-  --color-border: #525676;
   --color-surface: #28317e;
-  --color-tag-bg: #28317e;
-  --color-tag-text: #dadada;
-  --color-nav-active-bg: #28317e;
-  --color-nav-active-text: #ffffff;
+  --color-border: #525676;
+  --color-highlight-border: rgb(161 164 233 / 0.2);
+  --color-footer: #12163c;
+
+  --text-display-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
+  --text-headline-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
+  --text-heading: #a1a4e9;
+  --text-title: #e8efff;
+  --text-subtitle: #a6a7ff;
+
+  --text-body: #e8efff;
+  --text-body-secondary: #b7b7b7;
+  --text-body-description: #e8efff;
+
+  --text-nav: #e8efff;
+  --text-nav-active: #ffffff;
+  --bg-nav-active: #28317e;
+
+  --text-control-inactive: #71717c;
+  --text-meta: #71717c;
+  --text-tag: #dadada;
+  --bg-tag: #28317e;
+
+  --text-footer: #dadada;
+  --text-footer-muted: #b9b9bc;
+
   --color-btn-gradient: linear-gradient(135deg, #5049d5, #28317e);
   --color-hero-frame: linear-gradient(160deg, #5049d5, #12163c);
   --color-hero-border: rgb(161 164 233 / 0.35);
   --color-hero-glow: 0 24px 70px rgb(80 73 213 / 0.35);
-  --color-footer: #12163c;
-  --color-footer-text: #dadada;
-  --color-footer-muted: #b9b9bc;
-  --color-highlight-border: rgb(161 164 233 / 0.2);
-  --primary-rgb: 161 164 233;
-  --bg-rgb: 10 11 32;
+  --color-hero-outline: #4648b8;
   --icon-grad-start: #d3d5ff;
   --icon-grad-end: #8a8ee0;
-  --color-title-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
-  --color-section-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
 }
 
-/* ============ Variables - Logo ============ */
 :root[data-theme="dark"] .logo svg path:first-child {
   fill: #ffffff;
 }
@@ -131,7 +162,7 @@
   fill: #7579f5;
 }
 
-/* ============ Variables -Text Gradient ============ */
+/* ============ Text Gradient ============ */
 .text-gradient {
   background: var(--color-title-gradient);
   -webkit-background-clip: text;
@@ -493,7 +524,7 @@ body {
   gap: 0.75rem;
   max-width: 46ch;
   margin-bottom: 2rem;
-  color: var(--color-text-muted);
+  color: var(--color-text-description);
 }
 
 .hero-description p:last-child {
@@ -616,7 +647,7 @@ a:hover .social-icon {
 .job-title {
   font-size: 1.125rem;
   font-weight: 500;
-  color: var(--color-text);
+  color: var(--color-job-title);
 }
 
 .job-company {
@@ -635,7 +666,7 @@ a:hover .social-icon {
   padding-left: 1.25rem;
   list-style: disc;
   font-size: 0.9rem;
-  color: var(--color-text-muted);
+  color: var(--color-text-description);
 }
 
 .job-details li+li {
@@ -705,7 +736,7 @@ a:hover .social-icon {
   margin: 0.25rem 0 0.5rem;
   font-size: 1.125rem;
   font-weight: 700;
-  color: var(--color-text);
+  color: var(--color-);
 }
 
 .project-title a {
