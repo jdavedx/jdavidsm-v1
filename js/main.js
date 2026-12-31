@@ -110,3 +110,27 @@ themeToggle.addEventListener("click", () => {
 systemDarkQuery.addEventListener("change", () => {
   if (!document.documentElement.dataset.theme) syncThemeToggle();
 });
+
+// Language Switch Button
+
+const langSwitch = document.querySelector(".lang-switch");
+const langOptions = document.querySelectorAll(".lang-option");
+
+const syncLangSwitch = (lang) => {
+  langOptions.forEach((option) => {
+    option.classList.toggle("is-active", option.dataset.lang === lang);
+  });
+  langSwitch.setAttribute(
+    "aria-label",
+    lang === "es" ? "Switch language to English" : "Cambiar idioma a español"
+  );
+};
+
+syncLangSwitch(document.documentElement.lang === "en" ? "en" : "es");
+
+langSwitch.addEventListener("click", () => {
+  const current = document.documentElement.lang === "en" ? "en" : "es";
+  const next = current === "es" ? "en" : "es";
+  setLanguage(next);
+  syncLangSwitch(next);
+});
