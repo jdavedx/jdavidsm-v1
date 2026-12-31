@@ -948,7 +948,7 @@ a:focus-visible .arrow {
   display: grid;
   gap: 1rem;
   max-width: 65ch;
-  font-size: 1.0625rem;
+  font-size: 1rem;
   line-height: 1.7;
   color: var(--text-body);
 }
