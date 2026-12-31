@@ -164,7 +164,7 @@
 
 /* ============ Text Gradient ============ */
 .text-gradient {
-  background: var(--color-title-gradient);
+  background: var(--text-display-gradient);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -173,7 +173,7 @@
 }
 
 .text-gradient--subtitle {
-  background: var(--color-section-gradient);
+  background: var(--text-headline-gradient);
   -webkit-background-clip: text;
   background-clip: text;
 }
@@ -190,7 +190,7 @@ body {
   font-family: var(--font-family);
   font-weight: 500;
   line-height: 1.5;
-  color: var(--color-text);
+  color: var(--text-body);
   background: var(--color-bg);
 }
 
@@ -284,7 +284,7 @@ button {
   display: flex;
   gap: clamp(1.5rem, 5vw, 5rem);
   font-size: 1.125rem;
-  color: var(--color-text);
+  color: var(--text-nav);
 }
 
 .nav-list a {
@@ -300,17 +300,17 @@ button {
   inset: -0.375rem -0.875rem;
   z-index: -1;
   border-radius: 999px;
-  background: var(--color-nav-active-bg);
+  background: var(--bg-nav-active);
   opacity: 0;
   transition: opacity 0.25s ease;
 }
 
 .nav-list a:hover {
-  color: var(--color-heading);
+  color: var(--text-heading);
 }
 
 .nav-list a[aria-current="true"] {
-  color: var(--color-nav-active-text);
+  color: var(--text-nav-active);
   font-weight: 700;
 }
 
@@ -347,7 +347,7 @@ button {
   font-size: 0.8rem;
   font-weight: 700;
   line-height: 1;
-  color: var(--color-text-subtitle);
+  color: var(--text-control-inactive);
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -367,8 +367,8 @@ button {
 }
 
 .lang-option[aria-pressed="true"] {
-  background: var(--color-nav-active-bg);
-  color: var(--color-nav-active-text);
+  background: var(--bg-nav-active);
+  color: var(--text-nav-active);
 }
 
 .theme-toggle {
@@ -382,7 +382,7 @@ button {
   border: 1px solid var(--color-border);
   box-shadow: inset 0 0 0 0.5px var(--color-border);
   border-radius: 999px;
-  color: var(--color-heading);
+  color: var(--text-heading);
   transition: border-color 0.25s ease;
 }
 
@@ -407,7 +407,7 @@ button {
   width: 1.25rem;
   height: 1.25rem;
   border-radius: 50%;
-  background: var(--color-nav-active-bg);
+  background: var(--bg-nav-active);
   transition: transform 0.25s ease;
 }
 
@@ -422,7 +422,7 @@ button {
   justify-content: center;
   width: 2.5rem;
   height: 2.5rem;
-  border: 2px solid var(--color-text-subtile);
+  border: 2px solid var(--text-meta);
   border-radius: 50%;
   color: var(--color-primary);
   transition: border-color 0.25s ease;
@@ -509,14 +509,14 @@ body {
   font-size: clamp(2.5rem, 4.5vw, 3.5rem);
   font-weight: 800;
   line-height: 1.1;
-  color: var(--color-heading);
+  color: var(--text-heading);
 }
 
 .hero-subtitle {
   margin-bottom: 0.75rem;
   font-size: 1.375rem;
   font-weight: 600;
-  color: var(--color-subtitle);
+  color: var(--text-subtitle);
 }
 
 .hero-description {
@@ -524,11 +524,11 @@ body {
   gap: 0.75rem;
   max-width: 46ch;
   margin-bottom: 2rem;
-  color: var(--color-text-description);
+  color: var(--text-body-description);
 }
 
 .hero-description p:last-child {
-  color: var(--color-text-personal);
+  color: var(--text-body-secondary);
 }
 
 .hero-buttons {
@@ -557,12 +557,12 @@ body {
 
 .btn-secondary {
   border: 2px solid var(--color-primary);
-  color: var(--color-heading);
+  color: var(--text-heading);
 }
 
 .btn-secondary:hover {
-  background: var(--color-heading);
-  border-color: var(--color-heading);
+  background: var(--text-heading);
+  border-color: var(--text-heading);
   color: var(--color-bg);
 }
 
@@ -641,13 +641,13 @@ a:hover .social-icon {
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--color-text-subtitle);
+  color: var(--text-meta);
 }
 
 .job-title {
   font-size: 1.125rem;
   font-weight: 500;
-  color: var(--color-job-title);
+  color: var(--text-title);
 }
 
 .job-company {
@@ -657,7 +657,7 @@ a:hover .social-icon {
 .job-meta {
   margin-bottom: 0.75rem;
   font-size: 0.9rem;
-  color: var(--color-text-subtitle);
+  color: var(--text-meta);
 }
 
 .job-details {
@@ -666,7 +666,7 @@ a:hover .social-icon {
   padding-left: 1.25rem;
   list-style: disc;
   font-size: 0.9rem;
-  color: var(--color-text-description);
+  color: var(--text-body-description);
 }
 
 .job-details li+li {
@@ -682,10 +682,10 @@ a:hover .social-icon {
 .tag {
   padding: 0.25rem 0.75rem;
   border-radius: 999px;
-  background: var(--color-tag-bg);
+  background: var(--bg-tag);
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--color-tag-text);
+  color: var(--text-tag);
 }
 
 .section-link {
@@ -709,7 +709,7 @@ a:hover .social-icon {
   font-size: 2.25rem;
   font-weight: 800;
   line-height: 1.1;
-  color: var(--color-heading);
+  color: var(--text-heading);
 }
 
 .project-list {
@@ -736,7 +736,7 @@ a:hover .social-icon {
   margin: 0.25rem 0 0.5rem;
   font-size: 1.125rem;
   font-weight: 700;
-  color: var(--color-);
+  color: var(--text-title);
 }
 
 .project-title a {
@@ -771,7 +771,7 @@ a:hover .arrow {
 .project p {
   max-width: 80ch;
   font-size: 0.9rem;
-  color: var(--color-text-muted);
+  color: var(--text-body);
 }
 
 .job,
@@ -839,7 +839,7 @@ a:hover .arrow {
   gap: 0.5rem;
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--color-text-subtitle);
+  color: var(--text-meta);
   transition: color 0.2s ease;
 }
 
@@ -867,7 +867,7 @@ a:hover .arrow {
   line-height: 1.1;
   letter-spacing: -0.02em;
   text-wrap: balance;
-  color: var(--color-heading);
+  color: var(--text-heading);
 }
 
 .case-subtitle {
@@ -876,7 +876,7 @@ a:hover .arrow {
   font-weight: 500;
   line-height: 1.4;
   text-wrap: balance;
-  color: var(--color-text);
+  color: var(--text-body);
 }
 
 .case-body {
@@ -902,13 +902,13 @@ a:hover .arrow {
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--color-text-subtitle);
+  color: var(--text-meta);
 }
 
 .case-meta dd {
   margin: 0;
   font-size: 0.9rem;
-  color: var(--color-text-muted);
+  color: var(--text-body);
 }
 
 .case-description {
@@ -918,12 +918,12 @@ a:hover .arrow {
   max-width: 65ch;
   font-size: 1.0625rem;
   line-height: 1.7;
-  color: var(--color-text-muted);
+  color: var(--text-body);
 }
 
 .case-note {
   font-size: 0.85rem;
-  color: var(--color-text-subtitle);
+  color: var(--text-meta);
 }
 
 .case-gallery {
@@ -968,7 +968,7 @@ a:hover .arrow {
   margin-top: 5rem;
   padding-block: 3rem;
   background: var(--color-footer);
-  color: var(--color-footer-text);
+  color: var(--text-footer);
   font-size: 0.9rem;
 }
 
@@ -995,11 +995,11 @@ a:hover .arrow {
 
 .footer-brand-text {
   font-size: 0.9rem;
-  color: var(--color-footer-text);
+  color: var(--text-footer);
 }
 
 .footer-brand-text .footer-tag {
-  color: var(--color-footer-muted);
+  color: var(--text-footer-muted);
 }
 
 .footer-email {
@@ -1023,12 +1023,12 @@ a:hover .arrow {
   padding-top: 1rem;
   border-top: 1px solid rgba(255, 255, 255, 0.2);
   font-size: 0.85rem;
-  color: var(--color-footer-text);
+  color: var(--text-footer);
 }
 
 .footer-tech strong {
   font-weight: 700;
-  color: var(--color-footer-text);
+  color: var(--text-footer);
 }
 
 /* ============ Mobile ============ */
