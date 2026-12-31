@@ -11,6 +11,10 @@
   --color-surface: #d9d9d9;
   --color-border: #D2D3D9;
   --color-highlight-border: #ececfb;
+  --color-highlight-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.9),
+    inset 1px 0 0 rgb(255 255 255 / 0.5),
+    0 2px 5px rgb(var(--primary-rgb) / 0.1);
   --color-footer: #151a44;
 
   --text-display-gradient: linear-gradient(90deg, #151a44 0%, #1e1e6e 100%);
@@ -67,15 +71,19 @@
     --color-primary-hover: #645ee0;
     --color-surface: #28317e;
     --color-border: #525676;
-    --color-highlight-border: rgb(161 164 233 / 0.2);
+    --color-highlight-border: rgb(161 164 233 / 0.08);
+    --color-highlight-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.06),
+      inset 1px 0 0 rgb(255 255 255 / 0.03),
+      0 4px 12px rgb(0 0 0 / 0.25);
     --color-footer: #12163c;
 
     --text-display-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
-  --text-headline-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
-  --text-heading: #a1a4e9;
-  --text-title: #827bff;
-  --text-title-muted: #C5C8FF;
-  --text-subtitle: #827bff;
+    --text-headline-gradient: linear-gradient(180deg, #C5C8FF 0%, #8A8EE0 100%);
+    --text-heading: #a1a4e9;
+    --text-title: #827bff;
+    --text-title-muted: #C5C8FF;
+    --text-subtitle: #827bff;
 
     --text-body: #e8efff;
     --text-body-secondary: #b7b7b7;
@@ -121,7 +129,11 @@
   --color-primary-hover: #645ee0;
   --color-surface: #28317e;
   --color-border: #60679e;
-  --color-highlight-border: rgb(161 164 233 / 0.2);
+  --color-highlight-border: rgb(161 164 233 / 0.08);
+  --color-highlight-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.06),
+    inset 1px 0 0 rgb(255 255 255 / 0.03),
+    0 4px 12px rgb(0 0 0 / 0.25);
   --color-footer: #12163c;
 
   --text-display-gradient: linear-gradient(90deg, #E6E9FF 0%, #B7B9FA 44%, #7579F5 100%);
@@ -812,12 +824,9 @@ a:focus-visible .arrow {
   z-index: -1;
   border-radius: var(--radius-card);
   border: 1px solid var(--color-highlight-border);
-  background: linear-gradient(160deg, rgb(var(--primary-rgb) / 0.02), rgb(var(--primary-rgb) / 0.01));
+  background: linear-gradient(160deg, rgb(var(--primary-rgb) / 0.05), rgb(var(--primary-rgb) / 0.01));
   backdrop-filter: blur(12px) saturate(1.4);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.9),
-    inset 1px 0 0 rgb(255 255 255 / 0.5),
-    0 2px 5px rgb(var(--primary-rgb) / 0.1);
+ box-shadow: var(--color-highlight-shadow);
   opacity: 0;
   transition: opacity 0.3s ease;
 }
