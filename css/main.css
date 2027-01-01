@@ -117,6 +117,10 @@
   :root:not([data-theme="light"]) .logo svg path:last-child {
     fill: #7579f5;
   }
+
+  :root:not([data-theme="light"]) .theme-toggle-thumb {
+    transform: translateX(1.625rem);
+  }
 }
 
 :root[data-theme="dark"] {
@@ -174,6 +178,10 @@
 
 :root[data-theme="dark"] .logo svg path:last-child {
   fill: #7579f5;
+}
+
+:root[data-theme="dark"] .theme-toggle-thumb {
+  transform: translateX(1.625rem);
 }
 
 /* ============ Text Gradient ============ */
@@ -338,12 +346,6 @@ button {
   gap: clamp(1.5rem, 4vw, 4rem);
 }
 
-.header-controls {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-
 .lang-switch {
   display: inline-flex;
   align-items: stretch;
@@ -372,7 +374,8 @@ button {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.lang-option.is-active {
+:root[lang="es"] .lang-option[data-lang="es"],
+:root[lang="en"] .lang-option[data-lang="en"] {
   background: var(--bg-nav-active);
   color: var(--text-nav-active);
 }
@@ -417,8 +420,9 @@ button {
   transition: transform 0.25s ease;
 }
 
-.theme-toggle[aria-checked="true"] .theme-toggle-thumb {
-  transform: translateX(1.625rem);
+:root:not(.is-ready) .theme-toggle-thumb,
+:root:not(.is-ready) .lang-option {
+  transition: none;
 }
 
 /* ============ Header - Menu Toggle ============ */

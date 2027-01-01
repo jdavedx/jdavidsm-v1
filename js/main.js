@@ -82,6 +82,8 @@ desktopQuery.addEventListener("change", (event) => {
   if (event.matches) setMenuOpen(false);
 });
 
+// Theme Toggle Button
+
 const themeToggle = document.querySelector(".theme-toggle");
 const themeStorageKey = "theme";
 const systemDarkQuery = window.matchMedia("(prefers-color-scheme: dark)");
@@ -114,12 +116,8 @@ systemDarkQuery.addEventListener("change", () => {
 // Language Switch Button
 
 const langSwitch = document.querySelector(".lang-switch");
-const langOptions = document.querySelectorAll(".lang-option");
 
 const syncLangSwitch = (lang) => {
-  langOptions.forEach((option) => {
-    option.classList.toggle("is-active", option.dataset.lang === lang);
-  });
   langSwitch.setAttribute(
     "aria-label",
     lang === "es" ? "Switch language to English" : "Cambiar idioma a español"
@@ -132,5 +130,19 @@ langSwitch.addEventListener("click", () => {
   const current = document.documentElement.lang === "en" ? "en" : "es";
   const next = current === "es" ? "en" : "es";
   setLanguage(next);
-  syncLangSwitch(next);
+});
+
+const langObserver = new MutationObserver(() => {
+  syncLangSwitch(document.documentElement.lang === "en" ? "en" : "es");
+});
+
+langObserver.observe(document.documentElement, {
+  attributes: true,
+  attributeFilter: ["lang"],
+});
+
+requestAnimationFrame(() => {
+  requestAnimationFrame(() => {
+    document.documentElement.classList.add("is-ready");
+  });
 });

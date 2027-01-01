@@ -20,6 +20,14 @@
       } catch { }
     })();
   </script>
+  <script>
+    try {
+      const savedLang = localStorage.getItem("language");
+      if (savedLang === "en" || savedLang === "es") {
+        document.documentElement.lang = savedLang;
+      }
+    } catch { }
+  </script>
   <link rel="stylesheet" href="css/main.css">
   <script src="js/main.js" defer></script>
   <script src="js/i18n.js" defer></script>
@@ -48,7 +56,7 @@
           </ul>
         </nav>
         <button class="lang-switch" type="button" aria-label="Cambiar idioma a inglés">
-          <span class="lang-option is-active" data-lang="es" aria-hidden="true">ES</span>
+          <span class="lang-option" data-lang="es" aria-hidden="true">ES</span>
           <span class="lang-option" data-lang="en" aria-hidden="true">EN</span>
         </button>
         <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Modo oscuro"
